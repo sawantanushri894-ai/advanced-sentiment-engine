@@ -1,0 +1,7 @@
+aspect,Positive,Neutral,Negative,Avg_VADER_Score
+Battery & Performance,163,398,55,0.112
+Customer Service,368,0,129,0.158
+Delivery,57,410,247,-0.164
+Packaging,356,0,130,0.241
+Price,144,294,52,0.153
+Quality,237,201,114,0.094
